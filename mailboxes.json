@@ -10,6 +10,16 @@
       "password_encrypted": "{\"v\":1,\"iv\":\"ukN0oTBt9ovYHGdR\",\"data\":\"Oz2is+FWL3WHnXWb2t45J5y1YqfgXvFxt5ZhIz/+Ug0=\"}",
       "created_at": "2026-12-06T01:57:08.845Z",
       "updated_at": "2026-12-06T01:57:08.845Z"
+    },
+    {
+      "id": "fcba72f7-4b58-48b0-a456-1437ec01ccda",
+      "email": "webserviciocodigos@gmail.com",
+      "name": "webserviciocodigos",
+      "folder": "",
+      "active": 1,
+      "password_encrypted": "{\"v\":1,\"iv\":\"Xes0d8kqYHdHtQjs\",\"data\":\"837O4jWRikGUAHchNeIB2ndxe+IzymurJsLRGifXK5I=\"}",
+      "created_at": "2026-12-14T21:10:30.284Z",
+      "updated_at": "2026-12-14T21:10:30.284Z"
     }
   ]
 }
